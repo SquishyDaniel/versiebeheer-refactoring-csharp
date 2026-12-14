@@ -1,0 +1,17 @@
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/bin/Debug/net11.0/versiebeheer_refactoring
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/bin/Debug/net11.0/versiebeheer_refactoring.deps.json
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/bin/Debug/net11.0/versiebeheer_refactoring.runtimeconfig.json
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/bin/Debug/net11.0/versiebeheer_refactoring.runtimeconfig.dev.json
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/bin/Debug/net11.0/versiebeheer_refactoring.dll
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/bin/Debug/net11.0/versiebeheer_refactoring.pdb
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/obj/Debug/net11.0/versiebeheer_refactoring.GeneratedMSBuildEditorConfig.editorconfig
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/obj/Debug/net11.0/versiebeheer_refactoring.AssemblyInfoInputs.cache
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/obj/Debug/net11.0/versiebeheer_refactoring.AssemblyInfo.cs
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/obj/Debug/net11.0/versiebeheer_refactoring.csproj.CoreCompileInputs.cache
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/obj/Debug/net11.0/versiebeheer_refactoring.sourcelink.json
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/obj/Debug/net11.0/versiebeheer_refactoring.dll
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/obj/Debug/net11.0/refint/versiebeheer_refactoring.dll
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/obj/Debug/net11.0/versiebeheer_refactoring.pdb
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/obj/Debug/net11.0/versiebeheer_refactoring.genruntimeconfig.cache
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/obj/Debug/net11.0/ref/versiebeheer_refactoring.dll
+/Users/daniel/RiderProjects/versiebeheer_refactoring/versiebeheer_refactoring/obj/Debug/net11.0/versiebe.E9A03AFF.Up2Date
